@@ -189,10 +189,8 @@ cython_debug/
 ### Dados e saídas geradas ###
 # As 4 partes brutas têm ~195 MB cada: são baixadas e conferidas por `invoke ingestao`
 data/raw/*.csv
-data/raw/*.zip
 data/raw/*.tmp
 data/external/*.zip
-data/raw/*.json
 # Base curada (109 MB): recriada pelo notebook 02
 data/processed/*.parquet
 data/processed/*.csv
