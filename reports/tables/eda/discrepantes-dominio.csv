@@ -1,0 +1,8 @@
+regra;viagens;interpretação;pct
+duração < 1 min;4;desistência ou troca de bicicleta;0,0
+duração > 24 h;2571;bicicleta não devolvida;0,074
+início antes de maio;163;fora do período analisado;0,005
+coordenada fora da área de operação;1;erro de GPS;0,0
+ida e volta na mesma estação;115515;legítimo: passeio (distância 0 não é erro);3,345
+estação de oficina/depósito;133;movimento interno da operação;0,004
+destino em estação que nunca é origem;283;estações de Jersey City: suas origens estão em outro arquivo;0,008

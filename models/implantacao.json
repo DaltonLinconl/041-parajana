@@ -1,0 +1,13 @@
+{
+  "nomes": {
+    "A": "Midtown, Downtown e Williamsburg",
+    "B": "Upper Manhattan e oeste do Queens",
+    "C": "Brooklyn — oeste e sul",
+    "D": "Brooklyn — norte e leste",
+    "E": "Norte de Manhattan e Bronx"
+  },
+  "modelo_agrupamento": "K-Means k=5",
+  "acuracia_validacao_cruzada": 0.9813,
+  "estacoes_de_treino": 1823,
+  "periodo": "maio de 2023"
+}

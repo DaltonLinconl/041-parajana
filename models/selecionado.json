@@ -1,0 +1,25 @@
+{
+  "algoritmo": "K-Means",
+  "configuracao": "k=5",
+  "regioes": 5,
+  "silhueta": 0.4408,
+  "davies_bouldin": 0.7857,
+  "calinski_harabasz": 3213.6,
+  "menor_regiao": 0.1739,
+  "maior_regiao": 0.2255,
+  "estacoes": 1823,
+  "variaveis": [
+    "x_km",
+    "y_km"
+  ],
+  "configuracoes_testadas": 95,
+  "configuracoes_admitidas": 71,
+  "letras": {
+    "2": "A",
+    "0": "B",
+    "4": "C",
+    "1": "D",
+    "3": "E"
+  },
+  "arquivo": "agrupamento.joblib"
+}

@@ -1,0 +1,31 @@
+{
+  "origem": "https://s3.amazonaws.com/tripdata/2023-citibike-tripdata.zip",
+  "conferido_em": "2026-12-10T19:01:33",
+  "total_viagens": 3453144,
+  "partes": [
+    {
+      "arquivo": "202305-citibike-tripdata_1.csv",
+      "sha256": "2238d0e9408f1615d8a4267d98261089611f1b1a05ade217e9070db94c799233",
+      "linhas": 1000000,
+      "bytes": 195530590
+    },
+    {
+      "arquivo": "202305-citibike-tripdata_2.csv",
+      "sha256": "d07ae566557fe2a1f6cfa0db893d633289d4ff177a0ebc6660f13189bc1b7bbc",
+      "linhas": 1000000,
+      "bytes": 195590194
+    },
+    {
+      "arquivo": "202305-citibike-tripdata_3.csv",
+      "sha256": "407770514817b1c3af62ef6d6df8a3b201e92a90eceac54f5ed5f152d4b792c9",
+      "linhas": 1000000,
+      "bytes": 195612295
+    },
+    {
+      "arquivo": "202305-citibike-tripdata_4.csv",
+      "sha256": "3696c686373880ab67ff741673caf1ea38aa401ddd489845a92de17f27eb849c",
+      "linhas": 453144,
+      "bytes": 88949434
+    }
+  ]
+}

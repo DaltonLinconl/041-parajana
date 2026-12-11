@@ -1,0 +1,6 @@
+regiao;nome;estacoes;movimento;pct_movimento;movimento_por_dia;movimento_por_estacao_dia;rotas_proporcionais_de_10
+A;Midtown, Downtown e Williamsburg;411;3575187;0,5189;115329,0;280,6;5,2
+B;Upper Manhattan e oeste do Queens;372;1433035;0,208;46227,0;124,3;2,1
+C;Brooklyn — oeste e sul;318;871336;0,1265;28108,0;88,4;1,3
+D;Brooklyn — norte e leste;317;481273;0,0699;15525,0;49,0;0,7
+E;Norte de Manhattan e Bronx;405;529027;0,0768;17065,0;42,1;0,8

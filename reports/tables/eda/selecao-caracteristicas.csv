@@ -1,0 +1,11 @@
+colunas;decisão;motivo
+start_lat, start_lng, end_lat, end_lng;usar;"posição da estação = mediana das coordenadas; entra na distância"
+start_station_name, end_station_name;usar;chave da agregação por estação
+start_station_id, end_station_id;descartar;"1:1 com o nome; lidos como número perdem o zero final"
+ride_id;descartar;identificador único, sem valor analítico (sem repetição)
+started_at, ended_at;usar na limpeza;filtram o período e calculam a duração
+duracao_min;usar na limpeza e no perfil;"corta desistências e não devoluções; mediana descreve a região"
+member_casual;usar no perfil;% de membros por estação descreve a região (não entra na distância)
+rideable_type;usar no perfil;% de elétricas por estação descreve a região (não entra na distância)
+distancia_km;descartar;"redundante com a duração (Spearman alto); não pertence à estação"
+hora_inicio, dia_semana;descartar;o recorte horário fica como próxima etapa (saldo por faixa horária)

@@ -1,0 +1,48 @@
+;estacao;regiao;confianca
+46;2 Ave & E 125 St;B;0,6
+200;46 Ave & 5 St;B;0,6
+334;7 Ave & Central Park South;B;0,6
+375;Albany Ave & Winthrop St;C;0,6
+447;Bedford Ave & S 9 St;A;0,6
+476;Brevoort Pl & Bedford Ave;C;0,6
+477;Bridge St & Water St;A;0,6
+478;Bridge St & York St;C;0,6
+519;Broadway & W 58 St;B;0,6
+671;DeKalb Ave & Franklin Ave;D;0,6
+698;Dock St & Front St;A;0,6
+701;Driggs Ave & Lorimer St;A;0,6
+704;Driggs Ave & S 2 St;A;0,6
+735;E 123 St & Lexington Ave;B;0,6
+736;E 128 St & 3 Ave;E;0,6
+841;E 51 St & Lexington Ave;A;0,6
+843;E 53 St & Lexington Ave;B;0,6
+844;E 53 St & Madison Ave;A;0,6
+904;E New York Ave & Troy Ave;D;0,6
+909;Eastern Pkwy & Brooklyn Ave;C;0,6
+924;Emerson Pl & Myrtle Ave;D;0,6
+962;Front St & Gold St;A;0,6
+963;Front St & Jay St;A;0,6
+1024;Grand St & Havemeyer St;D;0,6
+1051;Hancock St & Bedford Ave;D;0,6
+1125;Kingston Ave & Carroll St;D;0,6
+1127;Kingston Ave & Montgomery St;C;0,6
+1221;Maple St & Albany Ave;C;0,6
+1297;N Henry St & Norman Ave;A;0,6
+1301;Nassau Ave & Newell St;A;0,6
+1302;Nassau Ave & Russell St;D;0,6
+1310;New York Ave & St Marks Ave;D;0,6
+1324;Old Fulton St;A;0,6
+1342;Park Ave & E 124 St;E;0,6
+1404;Railroad Ave & Kay Ave;A;0,6
+1435;S 3 St & Bedford Ave;A;0,6
+1437;S 4 St & Roebling St;D;0,6
+1439;S 5 Pl & S 5 St;D;0,6
+1471;Soissons Landing;C;0,6
+1531;Sterling Pl & New York Ave;C;0,6
+1547;Sunken Meadow Comfort Station;B;0,6
+1562;Tyler Ave & Maurice Ave;D;0,6
+1589;Vernon Blvd & 47 Rd;B;0,6
+1606;W 116 St & Amsterdam Ave;B;0,6
+1607;W 116 St & Broadway;E;0,6
+1709;W 56 St & 6 Ave;B;0,6
+1712;W 64 St & Thelonious Monk Circle;B;0,6

@@ -1,0 +1,10 @@
+achado;consequência
+As 4 partes do mês são cortadas pela estação de destino, não pelo tempo;"integrar as 4 partes; uma parte sozinha dá saldo errado"
+O movimento é concentrado: 10% das estações respondem por 36% das origens e destinos;regiões de maior movimento devem existir e ser identificáveis
+As estações formam manchas separadas por rios e parques;agrupamento geográfico é viável
+Origens e destinos por estação são quase a mesma medida no mês (Spearman ≈ 0,999);usar movimento (soma) e saldo (diferença)
+Ausência de estação é estrutural (elétricas soltas, não devolvidas), 0,24%;remover: não há estação onde contá-las
+41 estações de Jersey City e Hoboken só aparecem como destino;"remover da agregação; declarar a limitação"
+Durações de dias e de segundos não são deslocamentos;cortar em 1 min e 24 h, e não pelo IQR
+"Membro tem padrão casa–trabalho; avulso, de lazer no fim de semana";o perfil de usuário descreve as regiões
+Saldo pequeno e alternado entre estações vizinhas;o desequilíbrio deve ser mais intra-regional que entre regiões

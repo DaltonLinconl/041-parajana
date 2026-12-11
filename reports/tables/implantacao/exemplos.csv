@@ -1,0 +1,8 @@
+local;lat;lng;regiao;nome;confianca;fronteira;distancia_estacao_km;situacao
+Times Square;40,758;-73,9855;A;Midtown, Downtown e Williamsburg;1,0;False;0,25;ok
+Prospect Park (entrada norte);40,6727;-73,9701;C;Brooklyn — oeste e sul;1,0;False;0,07;ok
+Yankee Stadium;40,8296;-73,9262;E;Norte de Manhattan e Bronx;1,0;False;0,21;ok
+Astoria Park;40,7794;-73,9228;B;Upper Manhattan e oeste do Queens;1,0;False;0,05;ok
+Williamsburg — Bedford Av;40,7171;-73,9566;A;Midtown, Downtown e Williamsburg;1,0;False;0,02;ok
+Staten Island Ferry (St. George);40,6437;-74,0736;C;Brooklyn — oeste e sul;1,0;False;3,97;longe da rede atual: região indicativa
+Fora da área (Filadélfia);39,9526;-75,1652;;;0,0;False;;fora da área de operação

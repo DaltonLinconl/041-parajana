@@ -1,0 +1,5 @@
+member_casual;rideable_type;duracao_min;distancia_km
+casual;classic_bike;16,59;1,61
+casual;electric_bike;14,23;1,9
+member;classic_bike;8,45;1,18
+member;electric_bike;10,0;1,66

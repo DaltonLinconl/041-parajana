@@ -1,0 +1,8 @@
+regra;motivo;antes;removidas;depois;pct_removido
+1. integrar as 4 partes;cada parte é cortada pela estação de destino;3453144;0;3453144;0,0
+2. início em maio de 2023;viagens de março e abril não são o movimento do mês;3453144;163;3452981;0,005
+3. com estação de origem e de destino;sem estação não há onde contar a viagem;3452981;7758;3445223;0,225
+4. coordenadas na área de operação;coordenada (0, 0) é erro de registro;3445223;0;3445223;0,0
+5. duração de 1 min a 24 h;"segundos = desistência; dias = bicicleta não devolvida";3445223;55;3445168;0,002
+6. sem estação de oficina ou depósito;movimento interno da operação, não do público;3445168;131;3445037;0,004
+7. selecionar 11 colunas e tipar;colunas que sustentam os objetivos;3445037;0;3445037;0,0

@@ -1,0 +1,19 @@
+variavel;descricao;valores;Tipo
+ride_id;Código único da viagem;3453144 valores distintos;Identificador
+rideable_type;Tipo de bicicleta: clássica (classic_bike) ou elétrica (electric_bike);['classic_bike', 'electric_bike'];Nominal
+started_at;Data e hora em que a bicicleta foi retirada;['2023-03-18 16:08:13.698000', '2023-05-31 23:58:18.192000'];Temporal
+ended_at;Data e hora em que a bicicleta foi devolvida;['2023-05-01 00:00:06.723000', '2023-05-31 23:59:58.156000'];Temporal
+start_station_name;Nome da estação de retirada (origem);1825 categorias;Nominal
+start_station_id;Código da estação de retirada;1905 valores distintos;Identificador
+end_station_name;Nome da estação de devolução (destino);1866 categorias;Nominal
+end_station_id;Código da estação de devolução;1944 valores distintos;Identificador
+start_lat;Latitude da origem, em graus;[40.633385, 40.88226];Contínua
+start_lng;Longitude da origem, em graus;[-74.026823, -73.88145];Contínua
+end_lat;Latitude do destino, em graus;[0.0, 40.88226];Contínua
+end_lng;Longitude do destino, em graus;[-74.071061, 0.0];Contínua
+member_casual;Tipo de usuário: membro (assinante anual) ou avulso (casual);['member', 'casual'];Nominal
+arquivo;"Parte do arquivo mensal em que a viagem veio (1 a 4); acrescentada na carga";[1, 2, 3, 4];Nominal
+duracao_min;Derivada: duração da viagem em minutos (ended_at − started_at);[0.129733, 72567.744283];Contínua
+distancia_km;Derivada: distância em linha reta entre origem e destino, em km (haversine);[0.0, 8662.662365];Contínua
+hora_inicio;Derivada: hora do dia em que a viagem começou (0 a 23);[0.0, 23.0];Discreta
+dia_semana;Derivada: dia da semana do início (0 = segunda, 6 = domingo);[0.0, 6.0];Discreta

@@ -1,0 +1,210 @@
+{
+  "modelo": {
+    "algoritmo": "K-Means",
+    "configuracao": "k=5",
+    "regioes": 5,
+    "silhueta": 0.4408,
+    "davies_bouldin": 0.7857,
+    "calinski_harabasz": 3213.6,
+    "menor_regiao": 0.1739,
+    "maior_regiao": 0.2255,
+    "estacoes": 1823,
+    "variaveis": [
+      "x_km",
+      "y_km"
+    ],
+    "configuracoes_testadas": 95,
+    "configuracoes_admitidas": 71,
+    "letras": {
+      "2": "A",
+      "0": "B",
+      "4": "C",
+      "1": "D",
+      "3": "E"
+    },
+    "arquivo": "agrupamento.joblib"
+  },
+  "nomes": {
+    "A": "Midtown, Downtown e Williamsburg",
+    "B": "Upper Manhattan e oeste do Queens",
+    "C": "Brooklyn — oeste e sul",
+    "D": "Brooklyn — norte e leste",
+    "E": "Norte de Manhattan e Bronx"
+  },
+  "criterios": [
+    {
+      "objetivo": 1,
+      "criterio": "Número de regiões",
+      "meta": "4 a 12",
+      "obtido": "5",
+      "atende": true,
+      "critico": true
+    },
+    {
+      "objetivo": 1,
+      "criterio": "Menor região",
+      "meta": "≥ 3% das estações",
+      "obtido": "17.4%",
+      "atende": true,
+      "critico": true
+    },
+    {
+      "objetivo": 1,
+      "criterio": "O movimento distingue as regiões",
+      "meta": "razão ≥ 1.3, p < 0.05",
+      "obtido": "razão 7.57, p = 1.2e-172",
+      "atende": true,
+      "critico": true
+    },
+    {
+      "objetivo": 3,
+      "criterio": "Estação nova classificável",
+      "meta": "acurácia ≥ 85%",
+      "obtido": "98.1%",
+      "atende": true,
+      "critico": true
+    },
+    {
+      "objetivo": 1,
+      "criterio": "Separação geométrica",
+      "meta": "silhueta ≥ 0.25",
+      "obtido": "0.441",
+      "atende": true,
+      "critico": false
+    },
+    {
+      "objetivo": 3,
+      "criterio": "Cobertura",
+      "meta": "≥ 95% das estações",
+      "obtido": "100.0%",
+      "atende": true,
+      "critico": false
+    },
+    {
+      "objetivo": 1,
+      "criterio": "Concentração nas regiões prioritárias",
+      "meta": "≤ 30% das estações com ≥ 40% do movimento",
+      "obtido": "22.5% das estações, 51.9% do movimento",
+      "atende": true,
+      "critico": true
+    },
+    {
+      "objetivo": 2,
+      "criterio": "Saldo calculado por região",
+      "meta": "todas as regiões",
+      "obtido": "5 de 5",
+      "atende": true,
+      "critico": false
+    },
+    {
+      "objetivo": 2,
+      "criterio": "Regiões doadoras/receptoras apontadas",
+      "meta": "saldo acima de 2% do movimento",
+      "obtido": "0 região(ões) acima do limite",
+      "atende": true,
+      "critico": false
+    }
+  ],
+  "perfil": [
+    {
+      "regiao": "A",
+      "nome": "Midtown, Downtown e Williamsburg",
+      "estacoes": 411,
+      "origens": 1788670,
+      "destinos": 1786517,
+      "movimento": 3575187,
+      "movimento_por_estacao": 7861.0,
+      "saldo": 2153,
+      "desequilibrio_interno": 28643,
+      "pct_membros": 0.8217,
+      "pct_eletricas": 0.3279,
+      "duracao_mediana_min": 9.5611,
+      "pct_estacoes": 0.2255,
+      "pct_movimento": 0.5189,
+      "saldo_pct_movimento": 0.0006
+    },
+    {
+      "regiao": "B",
+      "nome": "Upper Manhattan e oeste do Queens",
+      "estacoes": 372,
+      "origens": 716377,
+      "destinos": 716658,
+      "movimento": 1433035,
+      "movimento_por_estacao": 2445.5,
+      "saldo": -281,
+      "desequilibrio_interno": 8297,
+      "pct_membros": 0.8377,
+      "pct_eletricas": 0.4544,
+      "duracao_mediana_min": 9.643,
+      "pct_estacoes": 0.2041,
+      "pct_movimento": 0.208,
+      "saldo_pct_movimento": -0.0002
+    },
+    {
+      "regiao": "C",
+      "nome": "Brooklyn — oeste e sul",
+      "estacoes": 318,
+      "origens": 433770,
+      "destinos": 437566,
+      "movimento": 871336,
+      "movimento_por_estacao": 2377.0,
+      "saldo": -3796,
+      "desequilibrio_interno": 4964,
+      "pct_membros": 0.8013,
+      "pct_eletricas": 0.3916,
+      "duracao_mediana_min": 10.4623,
+      "pct_estacoes": 0.1744,
+      "pct_movimento": 0.1265,
+      "saldo_pct_movimento": -0.0044
+    },
+    {
+      "regiao": "D",
+      "nome": "Brooklyn — norte e leste",
+      "estacoes": 317,
+      "origens": 241215,
+      "destinos": 240058,
+      "movimento": 481273,
+      "movimento_por_estacao": 1080.0,
+      "saldo": 1157,
+      "desequilibrio_interno": 4613,
+      "pct_membros": 0.731,
+      "pct_eletricas": 0.4806,
+      "duracao_mediana_min": 10.8,
+      "pct_estacoes": 0.1739,
+      "pct_movimento": 0.0699,
+      "saldo_pct_movimento": 0.0024
+    },
+    {
+      "regiao": "E",
+      "nome": "Norte de Manhattan e Bronx",
+      "estacoes": 405,
+      "origens": 265005,
+      "destinos": 264022,
+      "movimento": 529027,
+      "movimento_por_estacao": 1038.0,
+      "saldo": 983,
+      "desequilibrio_interno": 8357,
+      "pct_membros": 0.8681,
+      "pct_eletricas": 0.8341,
+      "duracao_mediana_min": 10.8526,
+      "pct_estacoes": 0.2222,
+      "pct_movimento": 0.0768,
+      "saldo_pct_movimento": 0.0019
+    }
+  ],
+  "kruskal": {
+    "H": 803.75,
+    "p": 1.1822657328960446e-172,
+    "razao": 7.573
+  },
+  "acuracia_cv": 0.9813,
+  "ari_medio": 0.9822,
+  "prioritarias": {
+    "regioes": [
+      "A"
+    ],
+    "pct_estacoes": 0.2255,
+    "pct_movimento": 0.5189
+  },
+  "decisao": "implantar"
+}

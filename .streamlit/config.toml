@@ -1,0 +1,3 @@
+[server]
+# Um mês do Citi Bike tem ~700 MB em CSV (~150 MB em ZIP).
+maxUploadSize = 2048

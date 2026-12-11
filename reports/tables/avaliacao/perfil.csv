@@ -1,0 +1,6 @@
+regiao;nome;estacoes;origens;destinos;movimento;movimento_por_estacao;saldo;desequilibrio_interno;pct_membros;pct_eletricas;duracao_mediana_min;pct_estacoes;pct_movimento;saldo_pct_movimento
+A;Midtown, Downtown e Williamsburg;411;1788670;1786517;3575187;7861,0;2153;28643;0,8217;0,3279;9,5611;0,2255;0,5189;0,0006
+B;Upper Manhattan e oeste do Queens;372;716377;716658;1433035;2445,5;-281;8297;0,8377;0,4544;9,643;0,2041;0,208;-0,0002
+C;Brooklyn — oeste e sul;318;433770;437566;871336;2377,0;-3796;4964;0,8013;0,3916;10,4623;0,1744;0,1265;-0,0044
+D;Brooklyn — norte e leste;317;241215;240058;481273;1080,0;1157;4613;0,731;0,4806;10,8;0,1739;0,0699;0,0024
+E;Norte de Manhattan e Bronx;405;265005;264022;529027;1038,0;983;8357;0,8681;0,8341;10,8526;0,2222;0,0768;0,0019

@@ -1,0 +1,8 @@
+descoberta;evidência
+Movimento concentrado;A região A tem 23% das estações e 52% das origens e destinos
+Regiões distinguíveis pelo movimento;razão de 7.6 entre a maior e a menor mediana por estação
+Desequilíbrio é interno;"nenhuma região passa de 2% de saldo; o desequilíbrio está entre estações vizinhas"
+Elétricas no norte;região E com 76% das viagens em elétrica
+Regiões estáveis;ARI médio de 0.98 em 20 reamostras
+Classificação de estação nova;acurácia de 98.1% em validação cruzada
+Limitação;"regiões em linha reta atravessam rios; saldo mensal esconde o pico"
