@@ -198,3 +198,5 @@ data/processed/*.parquet
 data/processed/*.csv
 # Site gerado pelo mkdocs build
 site/
+# imagens do projeto
+docs/imagens/eda/
